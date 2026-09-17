@@ -9,7 +9,16 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/$<CONFIGURATION>")
 
 project(Chip8 LANGUAGES CXX)
 
-add_subdirectory(vendor/SDL EXCLUDE_FROM_ALL)
+include(FetchContent)
+
+FetchContent_Declare(SDL3
+    GIT_REPOSITORY https://github.com/libsdl-org/SDL.git
+    GIT_TAG release-3.2.30
+    GIT_SHALLOW YES
+    FIND_PACKAGE_ARGS 3.2 QUIET CONFIG
+)
+
+FetchContent_MakeAvailable(SDL3)
 
 add_executable(Chip8 src/chip8.cpp)
 
