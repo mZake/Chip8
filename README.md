@@ -8,39 +8,68 @@ Chip8 is a single-file, simple and minimalist implementation of the CHIP-8 virtu
 - **Minimalist:** Focused on essential functionality.
 - **Low Dependency:** SDL3 is the only dependency.
 
-## Build Instructions
+## Getting Started
 
-Before proceeding, make sure you have CMake 3.15+ and a C++17 compiler installed.
+### Prerequisites
 
-Clone the repository using Git:
-```sh
-git clone https://github.com/mZake/Chip8.git --recursive
-cd Chip8
+- Git
+- CMake 3.15+
+- C++17 compiler
+
+### Building
+
+1. Clone the repository.
+
+   ```bash
+   git clone https://github.com/mZake/Chip8.git
+   cd Chip8
+   ```
+
+2. Configure and build.
+
+   ```bash
+   cmake -S . -B build
+   cmake --build build
+   ```
+
+### Running
+
+```bash
+./build/bin/Chip8 /path/to/rom.ch8
 ```
 
-Configure and build using CMake:
-```sh
-cmake -S . -B build
-cmake --build build
-```
-
-By default, the project is built in Debug mode. You can change this by setting the `CMAKE_BUILD_TYPE` option:
-```sh
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-```
-
-The build artifacts are placed in the `build/<Config>` directory.
+Demo ROMs can be found in the `roms` directory.
 
 ## How To Use
-Load CHIP-8 ROM:
-```sh
-chip8 /path/to/rom
-```
 
-While Chip8 is executing, you can use the following options:
-- Ctrl+S: Save snapshot of current state
-- Ctrl+L: Load latest saved snapshot
-- Ctrl+P: Pause/Resume execution
+### Shortcuts
+
+| Keybind | Shortcut |
+| --- | --- |
+| Ctrl+S | Save snapshot |
+| Ctrl+L | Load snapshot |
+| Ctrl+P | Pause/resume |
+
+### Keymap
+
+| CHIP-8 Key | Host Key |
+| --- | --- |
+| 0 | X |
+| 1 | 1 |
+| 2 | 2 |
+| 3 | 3 |
+| 4 | Q |
+| 5 | W |
+| 6 | E |
+| 7 | A |
+| 8 | S |
+| 9 | D |
+| A | Z |
+| B | C |
+| C | 4 |
+| D | R |
+| E | F |
+| F | V |
 
 ## References
 
