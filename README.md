@@ -52,24 +52,12 @@ Demo ROMs can be found in the `roms` directory.
 
 ### Keymap
 
-| CHIP-8 Key | Host Key |
-| --- | --- |
-| 0 | X |
-| 1 | 1 |
-| 2 | 2 |
-| 3 | 3 |
-| 4 | Q |
-| 5 | W |
-| 6 | E |
-| 7 | A |
-| 8 | S |
-| 9 | D |
-| A | Z |
-| B | C |
-| C | 4 |
-| D | R |
-| E | F |
-| F | V |
+| Col. 1 | Col. 2 | Col. 3 | Col. 4 |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| Q | W | E | R |
+| A | S | D | F |
+| Z | X | C | V |
 
 ## References
 
